@@ -41,3 +41,5 @@ cd teste-dev
 composer run dev
 php artisan migrate:fresh --seed
 ```
+
+Projeto vai estar disponivel em http://localhost:8000/contato
